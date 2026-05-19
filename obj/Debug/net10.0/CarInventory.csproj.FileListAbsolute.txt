@@ -1,0 +1,14 @@
+/Users/machine/Developer/Tranarc/CarInventory/bin/Debug/net10.0/CarInventory
+/Users/machine/Developer/Tranarc/CarInventory/bin/Debug/net10.0/CarInventory.deps.json
+/Users/machine/Developer/Tranarc/CarInventory/bin/Debug/net10.0/CarInventory.runtimeconfig.json
+/Users/machine/Developer/Tranarc/CarInventory/bin/Debug/net10.0/CarInventory.dll
+/Users/machine/Developer/Tranarc/CarInventory/bin/Debug/net10.0/CarInventory.pdb
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/CarInventory.GeneratedMSBuildEditorConfig.editorconfig
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/CarInventory.AssemblyInfoInputs.cache
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/CarInventory.AssemblyInfo.cs
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/CarInventory.csproj.CoreCompileInputs.cache
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/CarInventory.dll
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/refint/CarInventory.dll
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/CarInventory.pdb
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/CarInventory.genruntimeconfig.cache
+/Users/machine/Developer/Tranarc/CarInventory/obj/Debug/net10.0/ref/CarInventory.dll
